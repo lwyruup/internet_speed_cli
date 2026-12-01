@@ -6,6 +6,10 @@
 - Python 3.10+
 
 ## Установка
+```bash
+git clone https://github.com/lwyruup/internet_speed_cli.git
+cd internet_speed_cli
+```
 
 ```bash
 python3 -m venv .venv
